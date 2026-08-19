@@ -1,12 +1,13 @@
-<a href="https://glama.ai/mcp/servers/@Cactusinhand/mcp_server_notify"> <img width="380" height="200" src="https://glama.ai/mcp/servers/@Cactusinhand/mcp_server_notify/badge" alt="Glama badge for Notify MCP server" /> </a> [![MseeP.ai Security Assessment Badge](https://mseep.net/pr/cactusinhand-mcp-server-notify-badge.png)](https://mseep.ai/app/cactusinhand-mcp-server-notify) 
+<p align="center">
+  <img src="src/mcp_server_notify/assets/icon.png" width="112" alt="MCP Notify">
+</p>
 
-[![PyPI version](https://badge.fury.io/py/mcp-server-notify.svg)](https://badge.fury.io/py/mcp-server-notify)
+<h1 align="center">📢 MCP Notify</h1>
 
-[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/Cactusinhand/mcp_server_notify)](https://archestra.ai/mcp-catalog/Cactusinhand__mcp_server_notify)
-
-# MCP Notify Server
-
-[English](README.md) | [中文](README.zh.md)
+<p align="center"><sub>
+  qxZap fork of <a href="https://github.com/Cactusinhand/mcp_server_notify">Cactusinhand/mcp_server_notify</a>
+  · <a href="README.md">English</a>
+</sub></p>
 
 一个为 LLM 提供系统通知功能的 Model Context Protocol (MCP) 服务。当完成 agent 任务时，可以通过这个服务发送系统桌面通知并且带有音效。
 

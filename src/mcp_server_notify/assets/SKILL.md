@@ -95,7 +95,7 @@ shouldn't override that.
 ## Install (one-time per machine)
 
 ```
-pip install mcp-server-notify     # or: uv tool install mcp-server-notify
+uv tool install git+https://github.com/qxZap/mcp_server_notify
 notify-setup
 ```
 
@@ -114,7 +114,7 @@ To also expose this as an MCP tool, `notify-setup` prints the one-line
 | Symptom | Fix |
 | --- | --- |
 | Toast appears, nothing is spoken | Models not downloaded — run `notify-setup`. Speech never blocks or fails the toast. |
-| `notify` command not found | The install dir isn't on PATH; `python -m mcp_server_notify.cli` won't work either — reinstall with `pip install` or `uv tool install`. |
+| `notify` command not found | The install dir isn't on PATH; `python -m mcp_server_notify.cli` won't work either — reinstall with `uv tool install` and restart the shell. |
 | Toast source says a raw id, not "MCP Notify" | Windows caches toast identity; sign out and back in once. |
 | Speech is cut off mid-sentence | Something killed the process early — the CLI waits for playback, a wrapper script may not. |
 | Nothing at all on Windows | Focus Assist / Do Not Disturb is on, or notifications are off for this app in Windows Settings. |

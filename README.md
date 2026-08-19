@@ -1,23 +1,31 @@
-<a href="https://glama.ai/mcp/servers/@Cactusinhand/mcp_server_notify"> <img width="380" height="200" src="https://glama.ai/mcp/servers/@Cactusinhand/mcp_server_notify/badge" alt="Glama badge for Notify MCP server" /> </a> [![MseeP.ai Security Assessment Badge](https://mseep.net/pr/cactusinhand-mcp-server-notify-badge.png)](https://mseep.ai/app/cactusinhand-mcp-server-notify) 
+<p align="center">
+  <img src="src/mcp_server_notify/assets/icon.png" width="112" alt="MCP Notify">
+</p>
 
-[![PyPI version](https://badge.fury.io/py/mcp-server-notify.svg)](https://badge.fury.io/py/mcp-server-notify)
+<h1 align="center">📢 MCP Notify</h1>
 
-[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/Cactusinhand/mcp_server_notify)](https://archestra.ai/mcp-catalog/Cactusinhand__mcp_server_notify)
+<p align="center">
+  Desktop notifications for AI agents — a toast when a long task finishes, and
+  optionally a voice that tells you what happened,<br>so you don't have to babysit a terminal.
+</p>
 
+<p align="center">
+  <img alt="license MIT" src="https://img.shields.io/badge/license-MIT-green">
+  <img alt="Python 3.10+" src="https://img.shields.io/badge/python-3.10%2B-blue">
+  <img alt="Windows, macOS, Linux" src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey">
+  <img alt="offline voice" src="https://img.shields.io/badge/voice-Kokoro--82M%20offline-8957e5">
+</p>
 
-# 📢 MCP Notify Server (qxZap fork)
+<p align="center"><sub>
+  qxZap fork of <a href="https://github.com/Cactusinhand/mcp_server_notify">Cactusinhand/mcp_server_notify</a>
+  · <a href="README.zh.md">中文</a>
+</sub></p>
 
-[English](README.md) | [中文](README.zh.md)
-
-Desktop notifications for AI agents — a toast when a long task finishes, and
-optionally a voice that tells you what happened, so you don't have to babysit a
-terminal.
-
-> **Fork notes (qxZap).** On top of upstream:
+> **What this fork adds.** On top of upstream:
 > - Windows toast shows **"MCP Notify"** with a real icon, not "Python".
 > - Per-agent title prefix (`agent` field) so you know which agent is calling.
 > - Offline voice layer — [Kokoro-82M](https://github.com/thewh1teagle/kokoro-onnx)
->   runs locally, no API keys, no network.
+>   runs locally, no API keys, no network. Opt-in at setup.
 > - **Two ways to use it:** the MCP server, or the `notify` CLI + agent skill
 >   with no server at all.
 
@@ -26,10 +34,14 @@ terminal.
 ## 🚀 Quick start
 
 ```bash
-pip install mcp-server-notify     # or: uv tool install mcp-server-notify
-notify-setup                      # asks one question, installs the skill, test toast
+uv tool install git+https://github.com/qxZap/mcp_server_notify   # or: pip install git+https://...
+notify-setup          # asks one question, installs the skill, fires a test toast
 notify "Hello" "it works"
 ```
+
+> Install from git, not PyPI: the published `mcp-server-notify` is upstream's
+> 0.1.0, which predates the CLI, the skill and the voice layer (and crashes on
+> the MCP 2.x SDK).
 
 `notify-setup` asks whether you want **voice**:
 
